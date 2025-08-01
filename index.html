@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jeu de Saisie Rapide</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="game-container">
+        <h1>Jeu de Saisie Rapide</h1>
+        
+        <div class="stats-grid">
+            <div class="stat-item">
+                <div class="stat-label">Score</div>
+                <div class="stat-value" id="score">0</div>
+            </div>
+            <div class="stat-item">
+                <div class="stat-label">Temps</div>
+                <div class="stat-value" id="time">60</div>
+            </div>
+            <div class="stat-item">
+                <div class="stat-label">MPM</div>
+                <div class="stat-value" id="mpm">0</div>
+            </div>
+            <div class="stat-item">
+                <div class="stat-label">Précision</div>
+                <div class="stat-value" id="accuracy">100%</div>
+            </div>
+        </div>
+        
+        <div class="progress-container">
+            <div class="progress-bar" id="progress-bar"></div>
+        </div>
+        
+        <div class="word-display" id="word-display">
+            Cliquez sur "Commencer" pour débuter
+        </div>
+        
+        <div class="input-container">
+            <input type="text" id="word-input" placeholder="Tapez le mot ici..." disabled>
+        </div>
+        
+        <div class="button-group">
+            <button class="btn btn-start" id="start-btn">Commencer</button>
+            <button class="btn btn-restart" id="restart-btn" disabled>Recommencer</button>
+        </div>
+        
+        <div class="result-panel" id="result-panel">
+            <div class="result-title">
+                🎉 Partie terminée !
+            </div>
+            <div class="result-stats" id="result-stats"></div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
